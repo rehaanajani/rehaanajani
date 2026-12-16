@@ -21,15 +21,15 @@ I co-founded [NOETOS](https://noetos.co), where we build private, context-native
 ### Recently shipped
 
 <!-- shipped:start -->
-- [**dbt-bouncer**](https://github.com/godatadriven/dbt-bouncer) · [Read the model name from package and versioned refs in relationships tests](https://github.com/godatadriven/dbt-bouncer/pull/1245) <sub>1 hour ago</sub>
-- [**dbt-bouncer**](https://github.com/godatadriven/dbt-bouncer) · [Ignore comments in the hard-coded references fallback scan](https://github.com/godatadriven/dbt-bouncer/pull/1243) <sub>8 hours ago</sub>
-- [**carbonapi**](https://github.com/bookingcom/carbonapi) · [Substr: fix negative stop when start is not 0 or 1](https://github.com/bookingcom/carbonapi/pull/625) <sub>8 hours ago</sub>
-- [**dungbeetle**](https://github.com/zerodha/dungbeetle) · [Store VARCHAR result columns as TEXT](https://github.com/zerodha/dungbeetle/pull/91) <sub>9 hours ago</sub>
-- [**apra-fleet**](https://github.com/Apra-Labs/apra-fleet) · [Hold a live-evidence leaf out of verify while an ancestor's prerequisite is open](https://github.com/Apra-Labs/apra-fleet/pull/968) <sub>10 hours ago</sub>
+- [**jitsi-meet**](https://github.com/jitsi/jitsi-meet) · [Highlight mobile search matches when the query has extra spaces](https://github.com/jitsi/jitsi-meet/pull/18766) <sub>1 hour ago</sub>
+- [**dbt-bouncer**](https://github.com/godatadriven/dbt-bouncer) · [Read the model name from package and versioned refs in relationships tests](https://github.com/godatadriven/dbt-bouncer/pull/1245) <sub>8 hours ago</sub>
+- [**dbt-bouncer**](https://github.com/godatadriven/dbt-bouncer) · [Ignore comments in the hard-coded references fallback scan](https://github.com/godatadriven/dbt-bouncer/pull/1243) <sub>15 hours ago</sub>
+- [**carbonapi**](https://github.com/bookingcom/carbonapi) · [Substr: fix negative stop when start is not 0 or 1](https://github.com/bookingcom/carbonapi/pull/625) <sub>15 hours ago</sub>
+- [**dungbeetle**](https://github.com/zerodha/dungbeetle) · [Store VARCHAR result columns as TEXT](https://github.com/zerodha/dungbeetle/pull/91) <sub>16 hours ago</sub>
 <!-- shipped:end -->
 
 <!-- updated:start -->
-<sub>Pulled from merged pull requests and commits on public repos. Refreshed every six hours · last run 16 Dec 2026, 22:36 IST</sub>
+<sub>Pulled from merged pull requests and commits on public repos. Refreshed every six hours · last run 17 Dec 2026, 05:29 IST</sub>
 <!-- updated:end -->
 
 ### Selected work
