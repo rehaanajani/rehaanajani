@@ -21,15 +21,15 @@ I co-founded [NOETOS](https://noetos.co), where we build private, context-native
 ### Recently shipped
 
 <!-- shipped:start -->
-- [**apra-fleet**](https://github.com/Apra-Labs/apra-fleet) · [Remove PM agent files a newer release no longer ships](https://github.com/Apra-Labs/apra-fleet/pull/953) <sub>10 hours ago</sub>
-- [**apra-fleet**](https://github.com/Apra-Labs/apra-fleet) · [Default to gitnexus when the provider config is missing](https://github.com/Apra-Labs/apra-fleet/pull/951) <sub>10 hours ago</sub>
-- [**open-pdks**](https://github.com/fossi-foundation/open-pdks) · [Join Verilog lines that end in a single backslash](https://github.com/fossi-foundation/open-pdks/pull/609) <sub>11 hours ago</sub>
-- [**webpack**](https://github.com/webpack/webpack) · [Recognize resource fragments in unused alias checks](https://github.com/webpack/webpack/pull/24081) <sub>1 day ago</sub>
-- [**webpack**](https://github.com/webpack/webpack) · [Keep inferred names from logical assignments](https://github.com/webpack/webpack/pull/24083) <sub>1 day ago</sub>
+- [**dbt-bouncer**](https://github.com/godatadriven/dbt-bouncer) · [Read the model name from package and versioned refs in relationships tests](https://github.com/godatadriven/dbt-bouncer/pull/1245) <sub>1 hour ago</sub>
+- [**dbt-bouncer**](https://github.com/godatadriven/dbt-bouncer) · [Ignore comments in the hard-coded references fallback scan](https://github.com/godatadriven/dbt-bouncer/pull/1243) <sub>8 hours ago</sub>
+- [**carbonapi**](https://github.com/bookingcom/carbonapi) · [Substr: fix negative stop when start is not 0 or 1](https://github.com/bookingcom/carbonapi/pull/625) <sub>8 hours ago</sub>
+- [**dungbeetle**](https://github.com/zerodha/dungbeetle) · [Store VARCHAR result columns as TEXT](https://github.com/zerodha/dungbeetle/pull/91) <sub>9 hours ago</sub>
+- [**apra-fleet**](https://github.com/Apra-Labs/apra-fleet) · [Hold a live-evidence leaf out of verify while an ancestor's prerequisite is open](https://github.com/Apra-Labs/apra-fleet/pull/968) <sub>10 hours ago</sub>
 <!-- shipped:end -->
 
 <!-- updated:start -->
-<sub>Pulled from merged pull requests and commits on public repos. Refreshed every six hours · last run 16 Dec 2026, 11:23 IST</sub>
+<sub>Pulled from merged pull requests and commits on public repos. Refreshed every six hours · last run 16 Dec 2026, 22:36 IST</sub>
 <!-- updated:end -->
 
 ### Selected work
