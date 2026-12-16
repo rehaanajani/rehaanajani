@@ -21,15 +21,15 @@ I co-founded [NOETOS](https://noetos.co), where we build private, context-native
 ### Recently shipped
 
 <!-- shipped:start -->
-- [**apra-fleet**](https://github.com/Apra-Labs/apra-fleet) · [Count one verify bounce per pass, not one per gap bug](https://github.com/Apra-Labs/apra-fleet/pull/960) <sub>10 hours ago</sub>
-- [**apra-fleet**](https://github.com/Apra-Labs/apra-fleet) · [Remove only the shipped PM agent files, not the whole agents folder](https://github.com/Apra-Labs/apra-fleet/pull/952) <sub>10 hours ago</sub>
-- [**webpack**](https://github.com/webpack/webpack) · [Recognize resource fragments in unused alias checks](https://github.com/webpack/webpack/pull/24081) <sub>18 hours ago</sub>
-- [**webpack**](https://github.com/webpack/webpack) · [Keep inferred names from logical assignments](https://github.com/webpack/webpack/pull/24083) <sub>20 hours ago</sub>
-- [**pathfinder-xr**](https://github.com/rehaanajani/pathfinder-xr) · [Final submission: robustness fixes, final numbers, and the 길잡이 (Giljabi) name](https://github.com/rehaanajani/pathfinder-xr/pull/66) <sub>24 days ago</sub>
+- [**apra-fleet**](https://github.com/Apra-Labs/apra-fleet) · [Remove PM agent files a newer release no longer ships](https://github.com/Apra-Labs/apra-fleet/pull/953) <sub>10 hours ago</sub>
+- [**apra-fleet**](https://github.com/Apra-Labs/apra-fleet) · [Default to gitnexus when the provider config is missing](https://github.com/Apra-Labs/apra-fleet/pull/951) <sub>10 hours ago</sub>
+- [**open-pdks**](https://github.com/fossi-foundation/open-pdks) · [Join Verilog lines that end in a single backslash](https://github.com/fossi-foundation/open-pdks/pull/609) <sub>11 hours ago</sub>
+- [**webpack**](https://github.com/webpack/webpack) · [Recognize resource fragments in unused alias checks](https://github.com/webpack/webpack/pull/24081) <sub>1 day ago</sub>
+- [**webpack**](https://github.com/webpack/webpack) · [Keep inferred names from logical assignments](https://github.com/webpack/webpack/pull/24083) <sub>1 day ago</sub>
 <!-- shipped:end -->
 
 <!-- updated:start -->
-<sub>Pulled from merged pull requests and commits on public repos. Refreshed every six hours · last run 15 Dec 2026, 15:30 IST</sub>
+<sub>Pulled from merged pull requests and commits on public repos. Refreshed every six hours · last run 16 Dec 2026, 11:23 IST</sub>
 <!-- updated:end -->
 
 ### Selected work
