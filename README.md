@@ -21,15 +21,15 @@ I co-founded [NOETOS](https://noetos.co), where we build private, context-native
 ### Recently shipped
 
 <!-- shipped:start -->
-- [**jitsi-meet**](https://github.com/jitsi/jitsi-meet) · [Highlight mobile search matches when the query has extra spaces](https://github.com/jitsi/jitsi-meet/pull/18766) <sub>1 hour ago</sub>
-- [**dbt-bouncer**](https://github.com/godatadriven/dbt-bouncer) · [Read the model name from package and versioned refs in relationships tests](https://github.com/godatadriven/dbt-bouncer/pull/1245) <sub>8 hours ago</sub>
-- [**dbt-bouncer**](https://github.com/godatadriven/dbt-bouncer) · [Ignore comments in the hard-coded references fallback scan](https://github.com/godatadriven/dbt-bouncer/pull/1243) <sub>15 hours ago</sub>
-- [**carbonapi**](https://github.com/bookingcom/carbonapi) · [Substr: fix negative stop when start is not 0 or 1](https://github.com/bookingcom/carbonapi/pull/625) <sub>15 hours ago</sub>
-- [**dungbeetle**](https://github.com/zerodha/dungbeetle) · [Store VARCHAR result columns as TEXT](https://github.com/zerodha/dungbeetle/pull/91) <sub>16 hours ago</sub>
+- [**apra-fleet**](https://github.com/Apra-Labs/apra-fleet) · [Install PM role agents for Codex and dispatch roles to Codex members](https://github.com/Apra-Labs/apra-fleet/pull/955) <sub>1 hour ago</sub>
+- [**jitsi-meet**](https://github.com/jitsi/jitsi-meet) · [Highlight mobile search matches when the query has extra spaces](https://github.com/jitsi/jitsi-meet/pull/18766) <sub>7 hours ago</sub>
+- [**dbt-bouncer**](https://github.com/godatadriven/dbt-bouncer) · [Read the model name from package and versioned refs in relationships tests](https://github.com/godatadriven/dbt-bouncer/pull/1245) <sub>14 hours ago</sub>
+- [**dbt-bouncer**](https://github.com/godatadriven/dbt-bouncer) · [Ignore comments in the hard-coded references fallback scan](https://github.com/godatadriven/dbt-bouncer/pull/1243) <sub>20 hours ago</sub>
+- [**carbonapi**](https://github.com/bookingcom/carbonapi) · [Substr: fix negative stop when start is not 0 or 1](https://github.com/bookingcom/carbonapi/pull/625) <sub>21 hours ago</sub>
 <!-- shipped:end -->
 
 <!-- updated:start -->
-<sub>Pulled from merged pull requests and commits on public repos. Refreshed every six hours · last run 17 Dec 2026, 05:29 IST</sub>
+<sub>Pulled from merged pull requests and commits on public repos. Refreshed every six hours · last run 17 Dec 2026, 11:13 IST</sub>
 <!-- updated:end -->
 
 ### Selected work
