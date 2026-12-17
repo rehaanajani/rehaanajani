@@ -21,15 +21,15 @@ I co-founded [NOETOS](https://noetos.co), where we build private, context-native
 ### Recently shipped
 
 <!-- shipped:start -->
-- [**php-barcode-generator**](https://github.com/picqer/php-barcode-generator) · [Reject non-digit characters in the first half of EAN and UPC codes](https://github.com/picqer/php-barcode-generator/pull/231) <sub>1 hour ago</sub>
-- [**metassr**](https://github.com/metacall/metassr) · [Escaped project descriptions in package manifests](https://github.com/metacall/metassr/pull/278) <sub>1 hour ago</sub>
-- [**lastlight**](https://github.com/nearform/lastlight) · [Save build assets written by bash and script phases](https://github.com/nearform/lastlight/pull/576) <sub>2 hours ago</sub>
-- [**kubectl-rexec**](https://github.com/Adyen/kubectl-rexec) · [Copy files inside read-only directories](https://github.com/Adyen/kubectl-rexec/pull/279) <sub>4 hours ago</sub>
-- [**doggo**](https://github.com/mr-karan/doggo) · [Load ~/.config/doggo/config.toml on macOS and Windows](https://github.com/mr-karan/doggo/pull/280) <sub>5 hours ago</sub>
+- [**capsize**](https://github.com/seek-oss/capsize) · [CreateFontStack: Escape double quotes in font family names](https://github.com/seek-oss/capsize/pull/277) <sub>1 hour ago</sub>
+- [**php-barcode-generator**](https://github.com/picqer/php-barcode-generator) · [Reject non-digit characters in the first half of EAN and UPC codes](https://github.com/picqer/php-barcode-generator/pull/231) <sub>10 hours ago</sub>
+- [**metassr**](https://github.com/metacall/metassr) · [Escaped project descriptions in package manifests](https://github.com/metacall/metassr/pull/278) <sub>10 hours ago</sub>
+- [**lastlight**](https://github.com/nearform/lastlight) · [Save build assets written by bash and script phases](https://github.com/nearform/lastlight/pull/576) <sub>11 hours ago</sub>
+- [**kubectl-rexec**](https://github.com/Adyen/kubectl-rexec) · [Copy files inside read-only directories](https://github.com/Adyen/kubectl-rexec/pull/279) <sub>13 hours ago</sub>
 <!-- shipped:end -->
 
 <!-- updated:start -->
-<sub>Pulled from merged pull requests and commits on public repos. Refreshed every six hours · last run 17 Dec 2026, 18:24 IST</sub>
+<sub>Pulled from merged pull requests and commits on public repos. Refreshed every six hours · last run 18 Dec 2026, 03:29 IST</sub>
 <!-- updated:end -->
 
 ### Selected work
