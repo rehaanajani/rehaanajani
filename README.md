@@ -21,15 +21,15 @@ I co-founded [NOETOS](https://noetos.co), where we build private, context-native
 ### Recently shipped
 
 <!-- shipped:start -->
-- [**apra-fleet**](https://github.com/Apra-Labs/apra-fleet) · [Install PM role agents for Codex and dispatch roles to Codex members](https://github.com/Apra-Labs/apra-fleet/pull/955) <sub>1 hour ago</sub>
-- [**jitsi-meet**](https://github.com/jitsi/jitsi-meet) · [Highlight mobile search matches when the query has extra spaces](https://github.com/jitsi/jitsi-meet/pull/18766) <sub>7 hours ago</sub>
-- [**dbt-bouncer**](https://github.com/godatadriven/dbt-bouncer) · [Read the model name from package and versioned refs in relationships tests](https://github.com/godatadriven/dbt-bouncer/pull/1245) <sub>14 hours ago</sub>
-- [**dbt-bouncer**](https://github.com/godatadriven/dbt-bouncer) · [Ignore comments in the hard-coded references fallback scan](https://github.com/godatadriven/dbt-bouncer/pull/1243) <sub>20 hours ago</sub>
-- [**carbonapi**](https://github.com/bookingcom/carbonapi) · [Substr: fix negative stop when start is not 0 or 1](https://github.com/bookingcom/carbonapi/pull/625) <sub>21 hours ago</sub>
+- [**php-barcode-generator**](https://github.com/picqer/php-barcode-generator) · [Reject non-digit characters in the first half of EAN and UPC codes](https://github.com/picqer/php-barcode-generator/pull/231) <sub>1 hour ago</sub>
+- [**metassr**](https://github.com/metacall/metassr) · [Escaped project descriptions in package manifests](https://github.com/metacall/metassr/pull/278) <sub>1 hour ago</sub>
+- [**lastlight**](https://github.com/nearform/lastlight) · [Save build assets written by bash and script phases](https://github.com/nearform/lastlight/pull/576) <sub>2 hours ago</sub>
+- [**kubectl-rexec**](https://github.com/Adyen/kubectl-rexec) · [Copy files inside read-only directories](https://github.com/Adyen/kubectl-rexec/pull/279) <sub>4 hours ago</sub>
+- [**doggo**](https://github.com/mr-karan/doggo) · [Load ~/.config/doggo/config.toml on macOS and Windows](https://github.com/mr-karan/doggo/pull/280) <sub>5 hours ago</sub>
 <!-- shipped:end -->
 
 <!-- updated:start -->
-<sub>Pulled from merged pull requests and commits on public repos. Refreshed every six hours · last run 17 Dec 2026, 11:13 IST</sub>
+<sub>Pulled from merged pull requests and commits on public repos. Refreshed every six hours · last run 17 Dec 2026, 18:24 IST</sub>
 <!-- updated:end -->
 
 ### Selected work
