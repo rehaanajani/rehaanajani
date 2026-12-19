@@ -21,15 +21,15 @@ I co-founded [NOETOS](https://noetos.co), where we build private, context-native
 ### Recently shipped
 
 <!-- shipped:start -->
-- [**apertium-apy**](https://github.com/apertium/apertium-apy) · [Fix 'az' being converted to 'azb' instead of 'aze'](https://github.com/apertium/apertium-apy/pull/260) <sub>1 hour ago</sub>
+- [**laravel-decomposer**](https://github.com/lubusIN/laravel-decomposer) · [Count app size correctly when the app path contains an excluded folder name](https://github.com/lubusIN/laravel-decomposer/pull/46) <sub>3 hours ago</sub>
+- [**apertium-apy**](https://github.com/apertium/apertium-apy) · [Fix 'az' being converted to 'azb' instead of 'aze'](https://github.com/apertium/apertium-apy/pull/260) <sub>5 hours ago</sub>
 - [**BrowserGym**](https://github.com/ServiceNow/BrowserGym) · [Extract code actions when text comes before the code block](https://github.com/ServiceNow/BrowserGym/pull/441) <sub>1 day ago</sub>
 - [**vanilla-extract**](https://github.com/vanilla-extract-css/vanilla-extract) · [`css`: Don't quote `revert-layer` in `content` values](https://github.com/vanilla-extract-css/vanilla-extract/pull/1839) <sub>1 day ago</sub>
 - [**silverstripe-assets**](https://github.com/silverstripe/silverstripe-assets) · [FIX Matched the longest manipulation name first in variantParts()](https://github.com/silverstripe/silverstripe-assets/pull/735) <sub>1 day ago</sub>
-- [**silverstripe-framework**](https://github.com/silverstripe/silverstripe-framework) · [FIX Read the sender in TestMailer as a single address, not an array](https://github.com/silverstripe/silverstripe-framework/pull/12134) <sub>1 day ago</sub>
 <!-- shipped:end -->
 
 <!-- updated:start -->
-<sub>Pulled from merged pull requests and commits on public repos. Refreshed every six hours · last run 19 Dec 2026, 17:25 IST</sub>
+<sub>Pulled from merged pull requests and commits on public repos. Refreshed every six hours · last run 19 Dec 2026, 22:27 IST</sub>
 <!-- updated:end -->
 
 ### Selected work
