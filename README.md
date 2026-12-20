@@ -21,7 +21,7 @@ I co-founded [NOETOS](https://noetos.co), where we build private, context-native
 ### Recently shipped
 
 <!-- shipped:start -->
-- [**laravel-decomposer**](https://github.com/lubusIN/laravel-decomposer) · [Count app size correctly when the app path contains an excluded folder name](https://github.com/lubusIN/laravel-decomposer/pull/46) <sub>22 hours ago</sub>
+- [**laravel-decomposer**](https://github.com/lubusIN/laravel-decomposer) · [Count app size correctly when the app path contains an excluded folder name](https://github.com/lubusIN/laravel-decomposer/pull/46) <sub>1 day ago</sub>
 - [**apertium-apy**](https://github.com/apertium/apertium-apy) · [Fix 'az' being converted to 'azb' instead of 'aze'](https://github.com/apertium/apertium-apy/pull/260) <sub>1 day ago</sub>
 - [**BrowserGym**](https://github.com/ServiceNow/BrowserGym) · [Extract code actions when text comes before the code block](https://github.com/ServiceNow/BrowserGym/pull/441) <sub>2 days ago</sub>
 - [**vanilla-extract**](https://github.com/vanilla-extract-css/vanilla-extract) · [`css`: Don't quote `revert-layer` in `content` values](https://github.com/vanilla-extract-css/vanilla-extract/pull/1839) <sub>2 days ago</sub>
@@ -29,7 +29,7 @@ I co-founded [NOETOS](https://noetos.co), where we build private, context-native
 <!-- shipped:end -->
 
 <!-- updated:start -->
-<sub>Pulled from merged pull requests and commits on public repos. Refreshed every six hours · last run 20 Dec 2026, 17:33 IST</sub>
+<sub>Pulled from merged pull requests and commits on public repos. Refreshed every six hours · last run 20 Dec 2026, 22:45 IST</sub>
 <!-- updated:end -->
 
 ### Selected work
