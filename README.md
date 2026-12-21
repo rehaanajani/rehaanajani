@@ -21,15 +21,15 @@ I co-founded [NOETOS](https://noetos.co), where we build private, context-native
 ### Recently shipped
 
 <!-- shipped:start -->
-- [**laravel-decomposer**](https://github.com/lubusIN/laravel-decomposer) · [Count app size correctly when the app path contains an excluded folder name](https://github.com/lubusIN/laravel-decomposer/pull/46) <sub>1 day ago</sub>
-- [**apertium-apy**](https://github.com/apertium/apertium-apy) · [Fix 'az' being converted to 'azb' instead of 'aze'](https://github.com/apertium/apertium-apy/pull/260) <sub>1 day ago</sub>
-- [**BrowserGym**](https://github.com/ServiceNow/BrowserGym) · [Extract code actions when text comes before the code block](https://github.com/ServiceNow/BrowserGym/pull/441) <sub>2 days ago</sub>
-- [**vanilla-extract**](https://github.com/vanilla-extract-css/vanilla-extract) · [`css`: Don't quote `revert-layer` in `content` values](https://github.com/vanilla-extract-css/vanilla-extract/pull/1839) <sub>3 days ago</sub>
-- [**silverstripe-assets**](https://github.com/silverstripe/silverstripe-assets) · [FIX Matched the longest manipulation name first in variantParts()](https://github.com/silverstripe/silverstripe-assets/pull/735) <sub>3 days ago</sub>
+- [**lion**](https://github.com/ing-bank/lion) · [Round negative amounts the same way as positive ones](https://github.com/ing-bank/lion/pull/3026) <sub>1 hour ago</sub>
+- [**cat-vrs-python**](https://github.com/ga4gh/cat-vrs-python) · [Match required relations by primaryCoding code and system](https://github.com/ga4gh/cat-vrs-python/pull/56) <sub>1 hour ago</sub>
+- [**gantt**](https://github.com/frappe/gantt) · [Preserved three-digit milliseconds in formatted dates](https://github.com/frappe/gantt/pull/632) <sub>1 hour ago</sub>
+- [**phoenix**](https://github.com/HSF/phoenix) · [Keep values equal to the lower bound of a cut](https://github.com/HSF/phoenix/pull/1105) <sub>2 hours ago</sub>
+- [**meilisearch-js-plugins**](https://github.com/meilisearch/meilisearch-js-plugins) · [Return geo search results when placeholderSearch is false](https://github.com/meilisearch/meilisearch-js-plugins/pull/1531) <sub>3 hours ago</sub>
 <!-- shipped:end -->
 
 <!-- updated:start -->
-<sub>Pulled from merged pull requests and commits on public repos. Refreshed every six hours · last run 21 Dec 2026, 10:57 IST</sub>
+<sub>Pulled from merged pull requests and commits on public repos. Refreshed every six hours · last run 21 Dec 2026, 20:30 IST</sub>
 <!-- updated:end -->
 
 ### Selected work
