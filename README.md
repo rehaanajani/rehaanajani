@@ -41,7 +41,6 @@ I co-founded [NOETOS](https://noetos.co), where we build private, context-native
 | [**Socius**](https://github.com/solnikhil/Socius) | Open-source local agent that does the work instead of describing it. | Ideathon 3.0, 1st |
 | [**patao**](https://patao.vercel.app) | Voice talking-stage simulator on Sarvam's speech stack. | Sarvam × Kivi build-a-thon, 1st |
 | [**ETHRALENS**](https://github.com/rehaanajani/ETHRALENS) | GitHub Action that fails CI when a contract is too expensive for its users. | Published Action |
-| [**Dental PMS**](https://github.com/rehaanajani/Dental-PMS) | Offline-first clinic system in Gujarati, in daily use at a practising clinic. | Commissioned |
 
 ### Stack
 
