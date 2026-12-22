@@ -21,15 +21,15 @@ I co-founded [NOETOS](https://noetos.co), where we build private, context-native
 ### Recently shipped
 
 <!-- shipped:start -->
+- [**pgjdbc**](https://github.com/pgjdbc/pgjdbc) · [Compute PGline coefficients from two points as PostgreSQL does](https://github.com/pgjdbc/pgjdbc/pull/4580) <sub>1 hour ago</sub>
+- [**frappe-ui**](https://github.com/frappe/frappe-ui) · [Keep the range when typed input is invalid](https://github.com/frappe/frappe-ui/pull/1446) <sub>8 hours ago</sub>
 - [**lion**](https://github.com/ing-bank/lion) · [Round negative amounts the same way as positive ones](https://github.com/ing-bank/lion/pull/3026) <sub>1 day ago</sub>
 - [**cat-vrs-python**](https://github.com/ga4gh/cat-vrs-python) · [Match required relations by primaryCoding code and system](https://github.com/ga4gh/cat-vrs-python/pull/56) <sub>1 day ago</sub>
 - [**gantt**](https://github.com/frappe/gantt) · [Preserved three-digit milliseconds in formatted dates](https://github.com/frappe/gantt/pull/632) <sub>1 day ago</sub>
-- [**phoenix**](https://github.com/HSF/phoenix) · [Keep values equal to the lower bound of a cut](https://github.com/HSF/phoenix/pull/1105) <sub>1 day ago</sub>
-- [**meilisearch-js-plugins**](https://github.com/meilisearch/meilisearch-js-plugins) · [Return geo search results when placeholderSearch is false](https://github.com/meilisearch/meilisearch-js-plugins/pull/1531) <sub>1 day ago</sub>
 <!-- shipped:end -->
 
 <!-- updated:start -->
-<sub>Pulled from merged pull requests and commits on public repos. Refreshed every six hours · last run 22 Dec 2026, 19:23 IST</sub>
+<sub>Pulled from merged pull requests and commits on public repos. Refreshed every six hours · last run 23 Dec 2026, 04:29 IST</sub>
 <!-- updated:end -->
 
 ### Selected work
