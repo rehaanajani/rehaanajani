@@ -18,7 +18,7 @@ I build AI products and take them all the way to production. I co-founded [NOETO
 <tr>
 <td width="33%" valign="top"><a href="https://zuraksha.in"><img src="assets/zuraksha.jpg" alt="Zuraksha app showing a private QR code" width="100%"></a></td>
 <td width="33%" valign="top"><a href="https://noetos.co/mantra/"><img src="assets/mantra.jpg" alt="Three MANTRA app screens" width="100%"></a></td>
-<td width="33%" valign="top"><a href="https://tgoi.work"><img src="assets/tgoi.jpg" alt="TGOI office chat answering from project files" width="100%"></a></td>
+<td width="33%" valign="top"><a href="https://tgoi.work"><img src="assets/tgoi-chat.jpg" alt="TGOI office chat answering from project files" width="100%"></a></td>
 </tr>
 <tr>
 <td valign="top"><b><a href="https://zuraksha.in">Zuraksha</a></b><br>Digital identity shield. One private code replaces your phone number, and every field is shared only when you approve it. I'm the tech lead and built it end to end.<br><br><sub>React Native, Expo, Supabase, Postgres RLS</sub></td>
