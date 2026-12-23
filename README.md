@@ -105,14 +105,14 @@ Maintainers said: ["Good catch!"](https://github.com/ga4gh/cat-vrs-python/pull/5
 
 <!-- shipped:start -->
 - [**opnieuw**](https://github.com/channable/opnieuw) · [Keep the explicit cause of retried exceptions](https://github.com/channable/opnieuw/pull/48) <sub>1 hour ago</sub>
-- [**konflux-ci**](https://github.com/konflux-ci/konflux-ci) · [Escape apostrophes in release product names](https://github.com/konflux-ci/konflux-ci/pull/10544) <sub>1 hour ago</sub>
-- [**openQA-python-client**](https://github.com/os-autoinst/openQA-python-client) · [Keep parse=False when do_request retries](https://github.com/os-autoinst/openQA-python-client/pull/100) <sub>10 hours ago</sub>
-- [**pgjdbc**](https://github.com/pgjdbc/pgjdbc) · [Compute PGline coefficients from two points as PostgreSQL does](https://github.com/pgjdbc/pgjdbc/pull/4580) <sub>14 hours ago</sub>
-- [**frappe-ui**](https://github.com/frappe/frappe-ui) · [Keep the range when typed input is invalid](https://github.com/frappe/frappe-ui/pull/1446) <sub>21 hours ago</sub>
+- [**konflux-ci**](https://github.com/konflux-ci/konflux-ci) · [Escape apostrophes in release product names](https://github.com/konflux-ci/konflux-ci/pull/10544) <sub>2 hours ago</sub>
+- [**openQA-python-client**](https://github.com/os-autoinst/openQA-python-client) · [Keep parse=False when do_request retries](https://github.com/os-autoinst/openQA-python-client/pull/100) <sub>12 hours ago</sub>
+- [**pgjdbc**](https://github.com/pgjdbc/pgjdbc) · [Compute PGline coefficients from two points as PostgreSQL does](https://github.com/pgjdbc/pgjdbc/pull/4580) <sub>15 hours ago</sub>
+- [**frappe-ui**](https://github.com/frappe/frappe-ui) · [Keep the range when typed input is invalid](https://github.com/frappe/frappe-ui/pull/1446) <sub>23 hours ago</sub>
 <!-- shipped:end -->
 
 <!-- updated:start -->
-<sub>Pulled from merged pull requests and commits on public repos. Refreshed every six hours · last run 23 Dec 2026, 17:37 IST</sub>
+<sub>Pulled from merged pull requests and commits on public repos. Refreshed every six hours · last run 23 Dec 2026, 19:08 IST</sub>
 <!-- updated:end -->
 
 ### Selected work
