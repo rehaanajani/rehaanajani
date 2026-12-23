@@ -55,6 +55,19 @@ def merged_prs():
         yield {"repo": repo, "title": it["title"], "url": it["html_url"], "at": parse_time(merged)}
 
 
+def merged_totals():
+    """Same query as the website, so both show the same number."""
+    q = urllib.parse.quote(f"is:pr is:merged author:{USER} -user:{USER} -user:solnikhil")
+    repos, total = set(), 0
+    for page in range(1, 6):
+        data = api(f"/search/issues?per_page=100&page={page}&q={q}")
+        total = data["total_count"]
+        repos.update(i["repository_url"] for i in data["items"])
+        if page * 100 >= total:
+            break
+    return total, len(repos)
+
+
 def own_commits():
     repos = api(f"/users/{USER}/repos?type=owner&sort=pushed&per_page=20")
     for r in repos:
@@ -108,6 +121,10 @@ def replace(text, tag, body):
     return pattern.sub(lambda m: f"{m.group(1)}\n{body}\n{m.group(3)}", text)
 
 
+def replace_inline(text, tag, body):
+    return re.sub(rf"(<!-- {tag}:start -->).*?(<!-- {tag}:end -->)", lambda m: m.group(1) + body + m.group(2), text)
+
+
 def main():
     now = datetime.now(timezone.utc)
     items = []
@@ -130,6 +147,13 @@ def main():
     text = README.read_text()
     text = replace(text, "shipped", "\n".join(lines))
     text = replace(text, "updated", f"<sub>Pulled from merged pull requests and commits on public repos. Refreshed every six hours · last run {stamp}</sub>")
+    try:
+        total, repos = merged_totals()
+        if total:
+            text = replace(text, "total", f"**{total} pull requests merged in {repos} projects** since 13 December 2026.")
+            text = replace_inline(text, "count", f"**{total}** open-source fixes merged")
+    except Exception as e:  # keep the last good numbers
+        print(f"warning: merged_totals: {e}", file=sys.stderr)
     README.write_text(text)
 
     latest = shipped[0]
