@@ -42,15 +42,15 @@ I build AI products and take them all the way to production. I co-founded [NOETO
 #### Recently shipped
 
 <!-- shipped:start -->
-- [**pgjdbc**](https://github.com/pgjdbc/pgjdbc) · [Compute PGline coefficients from two points as PostgreSQL does](https://github.com/pgjdbc/pgjdbc/pull/4580) <sub>2 hours ago</sub>
-- [**frappe-ui**](https://github.com/frappe/frappe-ui) · [Keep the range when typed input is invalid](https://github.com/frappe/frappe-ui/pull/1446) <sub>9 hours ago</sub>
+- [**openQA-python-client**](https://github.com/os-autoinst/openQA-python-client) · [Keep parse=False when do_request retries](https://github.com/os-autoinst/openQA-python-client/pull/100) <sub>4 hours ago</sub>
+- [**pgjdbc**](https://github.com/pgjdbc/pgjdbc) · [Compute PGline coefficients from two points as PostgreSQL does](https://github.com/pgjdbc/pgjdbc/pull/4580) <sub>7 hours ago</sub>
+- [**frappe-ui**](https://github.com/frappe/frappe-ui) · [Keep the range when typed input is invalid](https://github.com/frappe/frappe-ui/pull/1446) <sub>15 hours ago</sub>
 - [**lion**](https://github.com/ing-bank/lion) · [Round negative amounts the same way as positive ones](https://github.com/ing-bank/lion/pull/3026) <sub>1 day ago</sub>
 - [**cat-vrs-python**](https://github.com/ga4gh/cat-vrs-python) · [Match required relations by primaryCoding code and system](https://github.com/ga4gh/cat-vrs-python/pull/56) <sub>1 day ago</sub>
-- [**gantt**](https://github.com/frappe/gantt) · [Preserved three-digit milliseconds in formatted dates](https://github.com/frappe/gantt/pull/632) <sub>1 day ago</sub>
 <!-- shipped:end -->
 
 <!-- updated:start -->
-<sub>Pulled from merged pull requests and commits on public repos. Refreshed every six hours · last run 23 Dec 2026, 05:43 IST</sub>
+<sub>Pulled from merged pull requests and commits on public repos. Refreshed every six hours · last run 23 Dec 2026, 11:23 IST</sub>
 <!-- updated:end -->
 
 ### Selected work
