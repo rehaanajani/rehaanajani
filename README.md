@@ -6,7 +6,7 @@
 
 I build AI products and take them all the way to production. I co-founded [NOETOS](https://noetos.co), where we build MANTRA and TGOI, and I'm the tech lead of [Zuraksha](https://zuraksha.in). Currently interning at [Excellon Software](https://www.excellonsoft.com), Nagpur; previously SDE Intern (AI) at MEDNET Labs. Second-year B.Tech CSE (AI and ML) at SRM.
 
-<a href="https://rehaanajani.me"><img alt="Rehaan Ajani's website" src="assets/portfolio-preview-2026-12.jpg" width="100%"></a>
+<a href="https://rehaanajani.me"><img alt="Rehaan Ajani's website" src="assets/website.jpg" width="100%"></a>
 
 **[See the full website ↗](https://rehaanajani.me)**
 
