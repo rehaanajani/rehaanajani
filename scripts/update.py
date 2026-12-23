@@ -133,8 +133,8 @@ def main():
     README.write_text(text)
 
     latest = shipped[0]
-    repo_name = latest["repo"].split("/", 1)[1].upper()
-    gen_header.write(f"LAST SHIPPED  {repo_name[:22]}  ·  {ago(latest['at'], now).upper()}")
+    repo_name = latest["repo"].split("/", 1)[1]
+    gen_header.write(f"Last shipped: {repo_name[:22]}, {ago(latest['at'], now)}")
     print(f"updated {len(shipped)} items; latest {latest['repo']}")
 
 

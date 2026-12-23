@@ -2,7 +2,7 @@
 
 GitHub serves README images through a sanitising proxy that blocks web fonts,
 so every glyph is converted to a path here. CSS animation inside the SVG still
-runs, which is what keeps the live dot pulsing.
+runs, which is what keeps the typing cursor blinking.
 
 The bottom-right line is the live part: update.py passes in the most recent
 thing shipped, and the scheduled workflow re-renders both themes.
@@ -12,7 +12,6 @@ from pathlib import Path
 from fontTools.pens.svgPathPen import SVGPathPen
 from fontTools.pens.transformPen import TransformPen
 from fontTools.ttLib import TTFont
-from fontTools.varLib import instancer
 
 ROOT = Path(__file__).resolve().parent.parent
 FONTS = ROOT / "assets" / "fonts"
@@ -26,11 +25,7 @@ _fonts = {}
 
 def font(kind):
     if kind not in _fonts:
-        if kind == "display":
-            f = instancer.instantiateVariableFont(TTFont(FONTS / "Archivo[wdth,wght].ttf"), {"wdth": 125, "wght": 900})
-        else:
-            f = instancer.instantiateVariableFont(TTFont(FONTS / "GeistMono[wght].ttf"), {"wght": 400})
-        _fonts[kind] = f
+        _fonts[kind] = TTFont(FONTS / "Typewriter.ttf")
     return _fonts[kind]
 
 
@@ -57,57 +52,43 @@ def right_aligned(kind, text, size, y, tracking):
     return d, W - PAD - w
 
 
-def dot_field(fg, opacity):
-    gap = 22
-    cells = "".join(
-        f'<rect x="{11 + i * gap}" y="{11 + j * gap}" width="1.4" height="1.4"/>'
-        for j in range(H // gap + 1)
-        for i in range(W // gap + 2)
-    )
-    return f'<g fill="{fg}" opacity="{opacity}" mask="url(#fade)">{cells}</g>'
-
-
 def render(theme, live):
     dark = theme == "dark"
-    bg = "#000000" if dark else "#ffffff"
-    fg = "#ffffff" if dark else "#0a0a0a"
-    dim = "#878787" if dark else "#8a8a8a"
-    line = "#292929" if dark else "#e2e2e2"
-    live_c = "#3ddc84" if dark else "#1a7f37"
+    paper, edge = ("#1c1e2c", "#12131d") if dark else ("#ecdcb2", "#cfae78")
+    ink = "#f1e3bd" if dark else "#1c1e2c"
+    dim = "#b9ab86" if dark else "#5a4f3b"
+    red = "#e0644f" if dark else "#97271a"
 
-    name_d, _ = text_path("display", "REHAAN AJANI", 92, PAD, 190, tracking=-0.02)
-    role_d, _ = text_path("mono", "FOUNDER  ·  AI ENGINEER  ·  CHENNAI", 14, PAD, 92, tracking=0.08)
-    co_d, _ = right_aligned("mono", "NOETOS  /  MANTRA  /  TGOI", 14, 92, 0.08)
-    tag_d, _ = text_path("mono", "SRM KTR  ·  B.TECH CSE (AI & ML)", 14, PAD, 252, tracking=0.08)
-    live_d, live_x = right_aligned("mono", live, 14, 252, 0.08)
+    name_d, name_w = text_path("type", "Rehaan Ajani", 92, PAD, 178)
+    role_d, _ = text_path("type", "AI engineer and co-founder of NOETOS", 21, PAD, 76)
+    co_d, _ = right_aligned("type", "MANTRA, TGOI and Zuraksha", 21, 76, 0)
+    tag_d, _ = text_path("type", "B.Tech CSE (AI and ML), SRM. Chennai", 19, PAD, 258)
+    live_d, live_x = right_aligned("type", live, 19, 258, 0)
+    ticks = "".join(
+        f'<path d="M{x} 0v{14 if i % 5 == 0 else 8}"/>' for i, x in enumerate(range(PAD, W - PAD + 1, 16))
+    )
 
-    return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}" role="img" aria-label="Rehaan Ajani. Founder, AI engineer, Chennai. {live.title()}.">
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}" role="img" aria-label="Rehaan Ajani. AI engineer and co-founder of NOETOS, Chennai. {live}.">
   <style>
-    @keyframes pulse {{ 0%, 100% {{ opacity: 1; }} 50% {{ opacity: 0.3; }} }}
-    @keyframes ring {{ 0% {{ r: 4px; opacity: 0.55; }} 100% {{ r: 12px; opacity: 0; }} }}
-    @keyframes drift {{ from {{ transform: translateX(0); }} to {{ transform: translateX(-22px); }} }}
-    .live {{ animation: pulse 2.4s ease-in-out infinite; }}
-    .ring {{ animation: ring 2.4s ease-out infinite; }}
-    .field {{ animation: drift 8s linear infinite; }}
-    @media (prefers-reduced-motion: reduce) {{ .live, .ring, .field {{ animation: none; }} }}
+    @keyframes type {{ 0%, 49% {{ opacity: 1; }} 50%, 100% {{ opacity: 0; }} }}
+    .cursor {{ animation: type 1.1s linear infinite; }}
+    @media (prefers-reduced-motion: reduce) {{ .cursor {{ animation: none; }} }}
   </style>
   <defs>
-    <radialGradient id="g" cx="80%" cy="28%" r="68%">
-      <stop offset="0" stop-color="#fff" stop-opacity="1"/>
-      <stop offset="0.78" stop-color="#fff" stop-opacity="0"/>
+    <radialGradient id="p" cx="50%" cy="45%" r="75%">
+      <stop offset="0.45" stop-color="{paper}"/>
+      <stop offset="1" stop-color="{edge}"/>
     </radialGradient>
-    <mask id="fade"><rect width="{W}" height="{H}" fill="url(#g)"/></mask>
   </defs>
-  <rect width="{W}" height="{H}" rx="18" fill="{bg}"/>
-  <g class="field">{dot_field(fg, 0.22 if dark else 0.3)}</g>
+  <rect width="{W}" height="{H}" rx="14" fill="url(#p)"/>
+  <g stroke="{dim}" stroke-width="1" opacity="0.55">{ticks}</g>
   <path d="{role_d}" fill="{dim}"/>
   <path d="{co_d}" fill="{dim}"/>
-  <path d="{name_d}" fill="{fg}"/>
-  <line x1="{PAD}" y1="218" x2="{W - PAD}" y2="218" stroke="{line}" stroke-width="1"/>
+  <path d="{name_d}" fill="{ink}"/>
+  <rect class="cursor" x="{PAD + name_w + 14:.0f}" y="172" width="46" height="9" fill="{red}"/>
+  <path d="M{PAD} 214 C{PAD + 260} 209 {PAD + 620} 211 {W - PAD} 214 C{PAD + 700} 216 {PAD + 260} 220 {PAD} 214Z" fill="{ink}"/>
   <path d="{tag_d}" fill="{dim}"/>
-  <circle class="ring" cx="{live_x - 18:.1f}" cy="247" r="4" fill="none" stroke="{live_c}" stroke-width="1.5"/>
-  <circle class="live" cx="{live_x - 18:.1f}" cy="247" r="4" fill="{live_c}"/>
-  <path d="{live_d}" fill="{fg}"/>
+  <path d="{live_d}" fill="{red}"/>
 </svg>
 '''
 
@@ -120,5 +101,5 @@ def write(live):
 if __name__ == "__main__":
     import sys
 
-    write(sys.argv[1] if len(sys.argv) > 1 else "SHIPPING AT NOETOS")
+    write(sys.argv[1] if len(sys.argv) > 1 else "Shipping at NOETOS")
     print("ok")
