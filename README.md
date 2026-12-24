@@ -10,7 +10,7 @@ I build AI products and take them all the way to production. I co-founded [NOETO
 
 **[See the full website ↗](https://rehaanajani.me)**
 
-**9.07** CGPA at SRM · **3,000+** people use MANTRA · **10** companies run on TGOI · **4** hackathon achievements · <!-- count:start -->**52** open-source fixes merged<!-- count:end -->
+**9.07** CGPA at SRM · **3,000+** people use MANTRA · **10** companies run on TGOI · **4** hackathon achievements · <!-- count:start -->**54** open-source fixes merged<!-- count:end -->
 
 ### Building
 
@@ -57,7 +57,7 @@ I build AI products and take them all the way to production. I co-founded [NOETO
 ### Open source
 
 <!-- total:start -->
-**52 pull requests merged in 31 projects** since 13 December 2026.
+**54 pull requests merged in 32 projects** since 13 December 2026.
 <!-- total:end -->
 
 Most come with a test that fails without the fix. I use AI coding tools for this work.
@@ -104,15 +104,15 @@ Maintainers said: ["Good catch!"](https://github.com/ga4gh/cat-vrs-python/pull/5
 #### Recently shipped
 
 <!-- shipped:start -->
-- [**metassr**](https://github.com/metacall/metassr) · [Stopped discovering stylesheets as pages](https://github.com/metacall/metassr/pull/280) <sub>17 hours ago</sub>
+- [**phoenix**](https://github.com/HSF/phoenix) · [Draw calorimeter cells in the chosen color](https://github.com/HSF/phoenix/pull/1226) <sub>1 hour ago</sub>
+- [**sparse_dot_topn**](https://github.com/ing-bank/sparse_dot_topn) · [BUG: Fix 32 bit index overflow in zip_sp_matmul_topn](https://github.com/ing-bank/sparse_dot_topn/pull/174) <sub>7 hours ago</sub>
+- [**metassr**](https://github.com/metacall/metassr) · [Stopped discovering stylesheets as pages](https://github.com/metacall/metassr/pull/280) <sub>1 day ago</sub>
 - [**opnieuw**](https://github.com/channable/opnieuw) · [Keep the explicit cause of retried exceptions](https://github.com/channable/opnieuw/pull/48) <sub>1 day ago</sub>
 - [**konflux-ci**](https://github.com/konflux-ci/konflux-ci) · [Escape apostrophes in release product names](https://github.com/konflux-ci/konflux-ci/pull/10544) <sub>1 day ago</sub>
-- [**openQA-python-client**](https://github.com/os-autoinst/openQA-python-client) · [Keep parse=False when do_request retries](https://github.com/os-autoinst/openQA-python-client/pull/100) <sub>1 day ago</sub>
-- [**pgjdbc**](https://github.com/pgjdbc/pgjdbc) · [Compute PGline coefficients from two points as PostgreSQL does](https://github.com/pgjdbc/pgjdbc/pull/4580) <sub>1 day ago</sub>
 <!-- shipped:end -->
 
 <!-- updated:start -->
-<sub>Pulled from merged pull requests and commits on public repos. Refreshed every six hours · last run 24 Dec 2026, 19:13 IST</sub>
+<sub>Pulled from merged pull requests and commits on public repos. Refreshed every six hours · last run 25 Dec 2026, 04:17 IST</sub>
 <!-- updated:end -->
 
 ### Selected work
