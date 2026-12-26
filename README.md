@@ -107,12 +107,12 @@ Maintainers said: ["Good catch!"](https://github.com/ga4gh/cat-vrs-python/pull/5
 - [**phoenix**](https://github.com/HSF/phoenix) · [Draw calorimeter cells in the chosen color](https://github.com/HSF/phoenix/pull/1226) <sub>1 day ago</sub>
 - [**sparse_dot_topn**](https://github.com/ing-bank/sparse_dot_topn) · [BUG: Fix 32 bit index overflow in zip_sp_matmul_topn](https://github.com/ing-bank/sparse_dot_topn/pull/174) <sub>1 day ago</sub>
 - [**metassr**](https://github.com/metacall/metassr) · [Stopped discovering stylesheets as pages](https://github.com/metacall/metassr/pull/280) <sub>2 days ago</sub>
-- [**opnieuw**](https://github.com/channable/opnieuw) · [Keep the explicit cause of retried exceptions](https://github.com/channable/opnieuw/pull/48) <sub>2 days ago</sub>
-- [**konflux-ci**](https://github.com/konflux-ci/konflux-ci) · [Escape apostrophes in release product names](https://github.com/konflux-ci/konflux-ci/pull/10544) <sub>2 days ago</sub>
+- [**opnieuw**](https://github.com/channable/opnieuw) · [Keep the explicit cause of retried exceptions](https://github.com/channable/opnieuw/pull/48) <sub>3 days ago</sub>
+- [**konflux-ci**](https://github.com/konflux-ci/konflux-ci) · [Escape apostrophes in release product names](https://github.com/konflux-ci/konflux-ci/pull/10544) <sub>3 days ago</sub>
 <!-- shipped:end -->
 
 <!-- updated:start -->
-<sub>Pulled from merged pull requests and commits on public repos. Refreshed every six hours · last run 26 Dec 2026, 11:15 IST</sub>
+<sub>Pulled from merged pull requests and commits on public repos. Refreshed every six hours · last run 26 Dec 2026, 18:23 IST</sub>
 <!-- updated:end -->
 
 ### Selected work
