@@ -10,7 +10,7 @@ I build AI products and take them all the way to production. I co-founded [NOETO
 
 **[See the full website ↗](https://rehaanajani.me)**
 
-**9.07** CGPA at SRM · **3,000+** people use MANTRA · **10** companies run on TGOI · **4** hackathon achievements · <!-- count:start -->**65** open-source fixes merged<!-- count:end -->
+**9.07** CGPA at SRM · **3,000+** people use MANTRA · **10** companies run on TGOI · **4** hackathon achievements · <!-- count:start -->**67** open-source fixes merged<!-- count:end -->
 
 ### Building
 
@@ -57,7 +57,7 @@ I build AI products and take them all the way to production. I co-founded [NOETO
 ### Open source
 
 <!-- total:start -->
-**65 pull requests merged in 36 projects** since 13 December 2026.
+**67 pull requests merged in 38 projects** since 13 December 2026.
 <!-- total:end -->
 
 Most come with a test that fails without the fix. I use AI coding tools for this work.
@@ -104,15 +104,15 @@ Maintainers said: ["Good catch!"](https://github.com/ga4gh/cat-vrs-python/pull/5
 #### Recently shipped
 
 <!-- shipped:start -->
-- [**phoenix**](https://github.com/HSF/phoenix) · [Finish loading when a geometry fails to load](https://github.com/HSF/phoenix/pull/1223) <sub>2 hours ago</sub>
-- [**phoenix**](https://github.com/HSF/phoenix) · [Skip the data of closed panels](https://github.com/HSF/phoenix/pull/1209) <sub>2 hours ago</sub>
-- [**apra-fleet**](https://github.com/Apra-Labs/apra-fleet) · [Give each launcher its own sprint-lock entry so two cannot both win a stale lock](https://github.com/Apra-Labs/apra-fleet/pull/963) <sub>6 hours ago</sub>
-- [**otpkit**](https://github.com/OneBusAway/otpkit) · [Keep a change to another vehicle of the same route as two rides](https://github.com/OneBusAway/otpkit/pull/230) <sub>7 hours ago</sub>
-- [**go-gtfs**](https://github.com/OneBusAway/go-gtfs) · [Compare trip updates by timestamp after completing their descriptors](https://github.com/OneBusAway/go-gtfs/pull/364) <sub>7 hours ago</sub>
+- [**sbmlutils**](https://github.com/matthiaskoenig/sbmlutils) · [Keep conversion factors and units inherited from the model when merging SBML files](https://github.com/matthiaskoenig/sbmlutils/pull/604) <sub>1 hour ago</sub>
+- [**paimon**](https://github.com/apache/paimon) · [[python] Reject invalid BOOLEAN literals in WHERE filters](https://github.com/apache/paimon/pull/12258) <sub>7 hours ago</sub>
+- [**phoenix**](https://github.com/HSF/phoenix) · [Finish loading when a geometry fails to load](https://github.com/HSF/phoenix/pull/1223) <sub>11 hours ago</sub>
+- [**phoenix**](https://github.com/HSF/phoenix) · [Skip the data of closed panels](https://github.com/HSF/phoenix/pull/1209) <sub>11 hours ago</sub>
+- [**apra-fleet**](https://github.com/Apra-Labs/apra-fleet) · [Give each launcher its own sprint-lock entry so two cannot both win a stale lock](https://github.com/Apra-Labs/apra-fleet/pull/963) <sub>15 hours ago</sub>
 <!-- shipped:end -->
 
 <!-- updated:start -->
-<sub>Pulled from merged pull requests and commits on public repos. Refreshed every six hours · last run 27 Dec 2026, 18:34 IST</sub>
+<sub>Pulled from merged pull requests and commits on public repos. Refreshed every six hours · last run 28 Dec 2026, 03:39 IST</sub>
 <!-- updated:end -->
 
 ### Selected work
