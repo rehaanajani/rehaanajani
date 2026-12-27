@@ -10,7 +10,7 @@ I build AI products and take them all the way to production. I co-founded [NOETO
 
 **[See the full website ↗](https://rehaanajani.me)**
 
-**9.07** CGPA at SRM · **3,000+** people use MANTRA · **10** companies run on TGOI · **4** hackathon achievements · <!-- count:start -->**57** open-source fixes merged<!-- count:end -->
+**9.07** CGPA at SRM · **3,000+** people use MANTRA · **10** companies run on TGOI · **4** hackathon achievements · <!-- count:start -->**60** open-source fixes merged<!-- count:end -->
 
 ### Building
 
@@ -57,7 +57,7 @@ I build AI products and take them all the way to production. I co-founded [NOETO
 ### Open source
 
 <!-- total:start -->
-**57 pull requests merged in 33 projects** since 13 December 2026.
+**60 pull requests merged in 35 projects** since 13 December 2026.
 <!-- total:end -->
 
 Most come with a test that fails without the fix. I use AI coding tools for this work.
@@ -104,15 +104,15 @@ Maintainers said: ["Good catch!"](https://github.com/ga4gh/cat-vrs-python/pull/5
 #### Recently shipped
 
 <!-- shipped:start -->
-- [**go-gtfs**](https://github.com/OneBusAway/go-gtfs) · [Treat empty stop IDs as missing when resolving realtime updates](https://github.com/OneBusAway/go-gtfs/pull/358) <sub>1 hour ago</sub>
-- [**go-gtfs**](https://github.com/OneBusAway/go-gtfs) · [Keep a timestamped vehicle position over one without a timestamp](https://github.com/OneBusAway/go-gtfs/pull/333) <sub>1 hour ago</sub>
-- [**phoenix**](https://github.com/HSF/phoenix) · [Draw calorimeter cells in the chosen color](https://github.com/HSF/phoenix/pull/1226) <sub>1 day ago</sub>
-- [**sparse_dot_topn**](https://github.com/ing-bank/sparse_dot_topn) · [BUG: Fix 32 bit index overflow in zip_sp_matmul_topn](https://github.com/ing-bank/sparse_dot_topn/pull/174) <sub>2 days ago</sub>
-- [**metassr**](https://github.com/metacall/metassr) · [Stopped discovering stylesheets as pages](https://github.com/metacall/metassr/pull/280) <sub>3 days ago</sub>
+- [**boa**](https://github.com/boa-dev/boa) · [Make RegExp replace step by code point under the v flag](https://github.com/boa-dev/boa/pull/5767) <sub>2 hours ago</sub>
+- [**go-gtfs**](https://github.com/OneBusAway/go-gtfs) · [Link vehicle positions that leave out trip details](https://github.com/OneBusAway/go-gtfs/pull/360) <sub>4 hours ago</sub>
+- [**silverstripe-cms**](https://github.com/silverstripe/silverstripe-cms) · [FIX Returned an empty string from getAbsoluteLiveLink() for unpublished pages](https://github.com/silverstripe/silverstripe-cms/pull/3214) <sub>5 hours ago</sub>
+- [**go-gtfs**](https://github.com/OneBusAway/go-gtfs) · [Treat empty stop IDs as missing when resolving realtime updates](https://github.com/OneBusAway/go-gtfs/pull/358) <sub>9 hours ago</sub>
+- [**phoenix**](https://github.com/HSF/phoenix) · [Draw calorimeter cells in the chosen color](https://github.com/HSF/phoenix/pull/1226) <sub>2 days ago</sub>
 <!-- shipped:end -->
 
 <!-- updated:start -->
-<sub>Pulled from merged pull requests and commits on public repos. Refreshed every six hours · last run 27 Dec 2026, 03:13 IST</sub>
+<sub>Pulled from merged pull requests and commits on public repos. Refreshed every six hours · last run 27 Dec 2026, 11:06 IST</sub>
 <!-- updated:end -->
 
 ### Selected work
