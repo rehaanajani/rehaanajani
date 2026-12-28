@@ -10,7 +10,7 @@ I build AI products and take them all the way to production. I co-founded [NOETO
 
 **[See the full website ↗](https://rehaanajani.me)**
 
-**9.07** CGPA at SRM · **3,000+** people use MANTRA · **10** companies run on TGOI · **4** hackathon achievements · <!-- count:start -->**73** open-source fixes merged<!-- count:end -->
+**9.07** CGPA at SRM · **3,000+** people use MANTRA · **10** companies run on TGOI · **4** hackathon achievements · <!-- count:start -->**76** open-source fixes merged<!-- count:end -->
 
 ### Building
 
@@ -57,7 +57,7 @@ I build AI products and take them all the way to production. I co-founded [NOETO
 ### Open source
 
 <!-- total:start -->
-**73 pull requests merged in 42 projects** since 13 December 2026.
+**76 pull requests merged in 43 projects** since 13 December 2026.
 <!-- total:end -->
 
 Most come with a test that fails without the fix. I use AI coding tools for this work.
@@ -104,15 +104,15 @@ Maintainers said: ["Good catch!"](https://github.com/ga4gh/cat-vrs-python/pull/5
 #### Recently shipped
 
 <!-- shipped:start -->
-- [**graphql-kotlin-codegen**](https://github.com/ExpediaGroup/graphql-kotlin-codegen) · [Escape $ in descriptions so the generated Kotlin compiles](https://github.com/ExpediaGroup/graphql-kotlin-codegen/pull/200) <sub>4 hours ago</sub>
-- [**cypress-codegen**](https://github.com/ExpediaGroup/cypress-codegen) · [Infer number type from negative numeric default arguments](https://github.com/ExpediaGroup/cypress-codegen/pull/506) <sub>4 hours ago</sub>
-- [**python-utils**](https://github.com/edulinq/python-utils) · [Fixed Timestamp.guess() multiplying small float seconds by 1000 twice.](https://github.com/edulinq/python-utils/pull/16) <sub>4 hours ago</sub>
-- [**sbmlutils**](https://github.com/matthiaskoenig/sbmlutils) · [Do not let a submodel inherit the attributes of the top-level model](https://github.com/matthiaskoenig/sbmlutils/pull/606) <sub>5 hours ago</sub>
-- [**pkpdsim**](https://github.com/matthiaskoenig/pkpdsim) · [Refuse a ps of an organ which has no tissue to exchange with](https://github.com/matthiaskoenig/pkpdsim/pull/458) <sub>5 hours ago</sub>
+- [**wayfinder**](https://github.com/OneBusAway/wayfinder) · [Keep a waiting bus listed until it departs](https://github.com/OneBusAway/wayfinder/pull/928) <sub>1 hour ago</sub>
+- [**phoenix**](https://github.com/HSF/phoenix) · [Test(app): repair the Cypress end-to-end tests](https://github.com/HSF/phoenix/pull/1207) <sub>3 hours ago</sub>
+- [**phoenix**](https://github.com/HSF/phoenix) · [Check the visibility of a collection in one pass](https://github.com/HSF/phoenix/pull/1318) <sub>3 hours ago</sub>
+- [**graphql-kotlin-codegen**](https://github.com/ExpediaGroup/graphql-kotlin-codegen) · [Escape $ in descriptions so the generated Kotlin compiles](https://github.com/ExpediaGroup/graphql-kotlin-codegen/pull/200) <sub>14 hours ago</sub>
+- [**cypress-codegen**](https://github.com/ExpediaGroup/cypress-codegen) · [Infer number type from negative numeric default arguments](https://github.com/ExpediaGroup/cypress-codegen/pull/506) <sub>14 hours ago</sub>
 <!-- shipped:end -->
 
 <!-- updated:start -->
-<sub>Pulled from merged pull requests and commits on public repos. Refreshed every six hours · last run 28 Dec 2026, 11:43 IST</sub>
+<sub>Pulled from merged pull requests and commits on public repos. Refreshed every six hours · last run 28 Dec 2026, 21:59 IST</sub>
 <!-- updated:end -->
 
 ### Selected work
