@@ -104,15 +104,15 @@ Maintainers said: ["Good catch!"](https://github.com/ga4gh/cat-vrs-python/pull/5
 #### Recently shipped
 
 <!-- shipped:start -->
-- [**PyBaMM**](https://github.com/pybamm-team/PyBaMM) · [Count parallel electrodes in lithium lost to SEI and plating](https://github.com/pybamm-team/PyBaMM/pull/6336) <sub>1 hour ago</sub>
-- [**MSS**](https://github.com/Open-MSS/MSS) · [Read TXT and write GPX flight tracks as UTF-8](https://github.com/Open-MSS/MSS/pull/3443) <sub>2 hours ago</sub>
-- [**tensormap**](https://github.com/c2siorg/tensormap) · [Stop small-scale columns from being zeroed](https://github.com/c2siorg/tensormap/pull/729) <sub>8 hours ago</sub>
-- [**drove-cli**](https://github.com/PhonePe/drove-cli) · [Fix Metadata crash in appinstances info, lsinstances info and tasks show](https://github.com/PhonePe/drove-cli/pull/36) <sub>13 hours ago</sub>
-- [**wayfinder**](https://github.com/OneBusAway/wayfinder) · [Keep a waiting bus listed until it departs](https://github.com/OneBusAway/wayfinder/pull/928) <sub>23 hours ago</sub>
+- [**PyBaMM**](https://github.com/pybamm-team/PyBaMM) · [Count parallel electrodes in lithium lost to SEI and plating](https://github.com/pybamm-team/PyBaMM/pull/6336) <sub>10 hours ago</sub>
+- [**MSS**](https://github.com/Open-MSS/MSS) · [Read TXT and write GPX flight tracks as UTF-8](https://github.com/Open-MSS/MSS/pull/3443) <sub>10 hours ago</sub>
+- [**tensormap**](https://github.com/c2siorg/tensormap) · [Stop small-scale columns from being zeroed](https://github.com/c2siorg/tensormap/pull/729) <sub>17 hours ago</sub>
+- [**drove-cli**](https://github.com/PhonePe/drove-cli) · [Fix Metadata crash in appinstances info, lsinstances info and tasks show](https://github.com/PhonePe/drove-cli/pull/36) <sub>22 hours ago</sub>
+- [**wayfinder**](https://github.com/OneBusAway/wayfinder) · [Keep a waiting bus listed until it departs](https://github.com/OneBusAway/wayfinder/pull/928) <sub>1 day ago</sub>
 <!-- shipped:end -->
 
 <!-- updated:start -->
-<sub>Pulled from merged pull requests and commits on public repos. Refreshed every six hours · last run 29 Dec 2026, 20:25 IST</sub>
+<sub>Pulled from merged pull requests and commits on public repos. Refreshed every six hours · last run 30 Dec 2026, 05:00 IST</sub>
 <!-- updated:end -->
 
 ### Selected work
