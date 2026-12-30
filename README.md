@@ -10,7 +10,7 @@ I build AI products and take them all the way to production. I co-founded [NOETO
 
 **[See the full website ↗](https://rehaanajani.me)**
 
-**9.07** CGPA at SRM · **3,000+** people use MANTRA · **10** companies run on TGOI · **4** hackathon achievements · <!-- count:start -->**80** open-source fixes merged<!-- count:end -->
+**9.07** CGPA at SRM · **3,000+** people use MANTRA · **10** companies run on TGOI · **4** hackathon achievements · <!-- count:start -->**81** open-source fixes merged<!-- count:end -->
 
 ### Building
 
@@ -57,7 +57,7 @@ I build AI products and take them all the way to production. I co-founded [NOETO
 ### Open source
 
 <!-- total:start -->
-**80 pull requests merged in 47 projects** since 13 December 2026.
+**81 pull requests merged in 47 projects** since 13 December 2026.
 <!-- total:end -->
 
 Most come with a test that fails without the fix. I use AI coding tools for this work.
@@ -104,15 +104,15 @@ Maintainers said: ["Good catch!"](https://github.com/ga4gh/cat-vrs-python/pull/5
 #### Recently shipped
 
 <!-- shipped:start -->
-- [**PyBaMM**](https://github.com/pybamm-team/PyBaMM) · [Count parallel electrodes in lithium lost to SEI and plating](https://github.com/pybamm-team/PyBaMM/pull/6336) <sub>17 hours ago</sub>
-- [**MSS**](https://github.com/Open-MSS/MSS) · [Read TXT and write GPX flight tracks as UTF-8](https://github.com/Open-MSS/MSS/pull/3443) <sub>17 hours ago</sub>
+- [**PyBaMM**](https://github.com/pybamm-team/PyBaMM) · [Count parallel electrodes in lithium lost to SEI and plating](https://github.com/pybamm-team/PyBaMM/pull/6336) <sub>1 day ago</sub>
+- [**MSS**](https://github.com/Open-MSS/MSS) · [Read TXT and write GPX flight tracks as UTF-8](https://github.com/Open-MSS/MSS/pull/3443) <sub>1 day ago</sub>
 - [**tensormap**](https://github.com/c2siorg/tensormap) · [Stop small-scale columns from being zeroed](https://github.com/c2siorg/tensormap/pull/729) <sub>1 day ago</sub>
 - [**drove-cli**](https://github.com/PhonePe/drove-cli) · [Fix Metadata crash in appinstances info, lsinstances info and tasks show](https://github.com/PhonePe/drove-cli/pull/36) <sub>1 day ago</sub>
 - [**wayfinder**](https://github.com/OneBusAway/wayfinder) · [Keep a waiting bus listed until it departs](https://github.com/OneBusAway/wayfinder/pull/928) <sub>1 day ago</sub>
 <!-- shipped:end -->
 
 <!-- updated:start -->
-<sub>Pulled from merged pull requests and commits on public repos. Refreshed every six hours · last run 30 Dec 2026, 11:39 IST</sub>
+<sub>Pulled from merged pull requests and commits on public repos. Refreshed every six hours · last run 30 Dec 2026, 19:41 IST</sub>
 <!-- updated:end -->
 
 ### Selected work
