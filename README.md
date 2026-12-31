@@ -10,7 +10,7 @@ I build AI products and take them all the way to production. I co-founded [NOETO
 
 **[See the full website ↗](https://rehaanajani.me)**
 
-**9.07** CGPA at SRM · **3,000+** people use MANTRA · **10** companies run on TGOI · **4** hackathon achievements · <!-- count:start -->**83** open-source fixes merged<!-- count:end -->
+**9.07** CGPA at SRM · **3,000+** people use MANTRA · **10** companies run on TGOI · **4** hackathon achievements · <!-- count:start -->**84** open-source fixes merged<!-- count:end -->
 
 ### Building
 
@@ -57,7 +57,7 @@ I build AI products and take them all the way to production. I co-founded [NOETO
 ### Open source
 
 <!-- total:start -->
-**83 pull requests merged in 49 projects** since 13 December 2026.
+**84 pull requests merged in 50 projects** since 13 December 2026.
 <!-- total:end -->
 
 Most come with a test that fails without the fix. I use AI coding tools for this work.
@@ -104,15 +104,15 @@ Maintainers said: ["Good catch!"](https://github.com/ga4gh/cat-vrs-python/pull/5
 #### Recently shipped
 
 <!-- shipped:start -->
-- [**apertium-regtest**](https://github.com/apertium/apertium-regtest) · [Split the readings of a lexical unit that contains an escape](https://github.com/apertium/apertium-regtest/pull/50) <sub>5 hours ago</sub>
-- [**pyvcell**](https://github.com/virtualcell/pyvcell) · [Read vcField references without evaluating the model's expressions](https://github.com/virtualcell/pyvcell/pull/84) <sub>7 hours ago</sub>
+- [**cyREST**](https://github.com/cytoscape/cyREST) · [Restore endpoints broken by the Jakarta port](https://github.com/cytoscape/cyREST/pull/117) <sub>1 hour ago</sub>
+- [**apertium-regtest**](https://github.com/apertium/apertium-regtest) · [Split the readings of a lexical unit that contains an escape](https://github.com/apertium/apertium-regtest/pull/50) <sub>12 hours ago</sub>
+- [**pyvcell**](https://github.com/virtualcell/pyvcell) · [Read vcField references without evaluating the model's expressions](https://github.com/virtualcell/pyvcell/pull/84) <sub>13 hours ago</sub>
 - [**PyBaMM**](https://github.com/pybamm-team/PyBaMM) · [Count parallel electrodes in lithium lost to SEI and plating](https://github.com/pybamm-team/PyBaMM/pull/6336) <sub>1 day ago</sub>
 - [**MSS**](https://github.com/Open-MSS/MSS) · [Read TXT and write GPX flight tracks as UTF-8](https://github.com/Open-MSS/MSS/pull/3443) <sub>1 day ago</sub>
-- [**tensormap**](https://github.com/c2siorg/tensormap) · [Stop small-scale columns from being zeroed](https://github.com/c2siorg/tensormap/pull/729) <sub>1 day ago</sub>
 <!-- shipped:end -->
 
 <!-- updated:start -->
-<sub>Pulled from merged pull requests and commits on public repos. Refreshed every six hours · last run 31 Dec 2026, 05:03 IST</sub>
+<sub>Pulled from merged pull requests and commits on public repos. Refreshed every six hours · last run 31 Dec 2026, 11:38 IST</sub>
 <!-- updated:end -->
 
 ### Selected work
