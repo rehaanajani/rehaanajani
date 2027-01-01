@@ -104,15 +104,15 @@ Maintainers said: ["Good catch!"](https://github.com/ga4gh/cat-vrs-python/pull/5
 #### Recently shipped
 
 <!-- shipped:start -->
-- [**file-transfer-app**](https://github.com/cytoscape/file-transfer-app) · [Fix the year of modified times, and keep the existing file when a download fails](https://github.com/cytoscape/file-transfer-app/pull/1) <sub>10 hours ago</sub>
-- [**cyChart**](https://github.com/cytoscape/cyChart) · [Make the created filter match the chart](https://github.com/cytoscape/cyChart/pull/35) <sub>10 hours ago</sub>
-- [**enhancedGraphics**](https://github.com/RBVI/enhancedGraphics) · [Fixed charts with missing values, Long columns and lists imported as text](https://github.com/RBVI/enhancedGraphics/pull/9) <sub>10 hours ago</sub>
-- [**cytoscape-desktop-mcp**](https://github.com/cytoscape/cytoscape-desktop-mcp) · [Fix reading of quoted and pipe-delimited text files](https://github.com/cytoscape/cytoscape-desktop-mcp/pull/28) <sub>10 hours ago</sub>
-- [**aMatReader**](https://github.com/cytoscape/aMatReader) · [Fixes node names read from the matrix header](https://github.com/cytoscape/aMatReader/pull/11) <sub>10 hours ago</sub>
+- [**file-transfer-app**](https://github.com/cytoscape/file-transfer-app) · [Fix the year of modified times, and keep the existing file when a download fails](https://github.com/cytoscape/file-transfer-app/pull/1) <sub>23 hours ago</sub>
+- [**cyChart**](https://github.com/cytoscape/cyChart) · [Make the created filter match the chart](https://github.com/cytoscape/cyChart/pull/35) <sub>23 hours ago</sub>
+- [**enhancedGraphics**](https://github.com/RBVI/enhancedGraphics) · [Fixed charts with missing values, Long columns and lists imported as text](https://github.com/RBVI/enhancedGraphics/pull/9) <sub>23 hours ago</sub>
+- [**cytoscape-desktop-mcp**](https://github.com/cytoscape/cytoscape-desktop-mcp) · [Fix reading of quoted and pipe-delimited text files](https://github.com/cytoscape/cytoscape-desktop-mcp/pull/28) <sub>23 hours ago</sub>
+- [**aMatReader**](https://github.com/cytoscape/aMatReader) · [Fixes node names read from the matrix header](https://github.com/cytoscape/aMatReader/pull/11) <sub>23 hours ago</sub>
 <!-- shipped:end -->
 
 <!-- updated:start -->
-<sub>Pulled from merged pull requests and commits on public repos. Refreshed every six hours · last run 01 Jan 2027, 12:13 IST</sub>
+<sub>Pulled from merged pull requests and commits on public repos. Refreshed every six hours · last run 02 Jan 2027, 01:16 IST</sub>
 <!-- updated:end -->
 
 ### Selected work
